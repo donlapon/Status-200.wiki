@@ -1,4 +1,4 @@
-## API: Search
+## API: GetCountryList
 
 ### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2)คำอธิบาย
 
@@ -66,7 +66,7 @@ string
 
 รูปภาพสินค้า
 
-## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api-product-detail)API: Product Detail
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api-product-detail)API: PostDate
 
 ### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-1)คำอธิบาย
 
@@ -131,7 +131,7 @@ string
 
 รูปภาพสินค้า
 
-## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--submit-order)API : Submit Order
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--submit-order)API : GetPackageList
 
 ### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-2)คำอธิบาย
 
@@ -275,7 +275,7 @@ decimal
 
 ราคารวม
 
-## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)API : Confirm Payment
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)API : PostUserDetail
 
 ### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-3)คำอธิบาย
 
