@@ -1,5 +1,6 @@
 
-## :large_blue_circle: 1. API: GetCountryList
+
+## 1. API: GetCountryList
 ### Explanation
 To get a list of countries.
 ### URL: /api/v1/countries
@@ -34,7 +35,7 @@ To get a list of countries.
 | country_code | string | Code of Country |
 
 
-## :large_blue_circle: 2.  API: PostDate
+## 2.  API: PostDate
 ### Explanation
 To post start date, end date and number of date into API.
 
@@ -64,7 +65,7 @@ To post start date, end date and number of date into API.
 | number_date | int | Amount of Trip Day |
 | package_id | int | ID of Package |
 
-##  :large_blue_circle: 3. API : GetPackageList
+## 3. API : GetPackageList
 ### Explanation
 To get a list of packages.	
 
@@ -92,7 +93,7 @@ To get a list of packages.
 | id | int | ID of package |
 | package_name | String | Name of Package |
 
-##  :large_blue_circle: 4. API : PostUserDetail
+## 4. API : PostUserDetail
 ### Explanation
 To post user details into API
 
@@ -130,7 +131,7 @@ To post user details into API
 | beneficially_name | string | Name of Beneficiary |
 
 
-##  :large_blue_circle: 5. API : GetInsurancePremium
+## 5. API : GetInsurancePremium
 ### Explanation
 To get a calculated insurance premium from ...
 
@@ -167,7 +168,7 @@ To get a calculated insurance premium from ...
 
 
 
-##  :large_blue_circle: 6. API : GetUserDetail
+## 6. API : GetUserDetail
 ### Explanation
 To get user details...
 
@@ -204,7 +205,7 @@ To get user details...
 | birth_date| string | Date of Birth |
 
 
-##  :large_blue_circle: 7. API : PostConfirmPayment
+## 7. API : PostConfirmPayment
 ### Explanation
 To post a confirm payment by sending payment information to make a purchase from the bank.
 
@@ -234,7 +235,7 @@ To post a confirm payment by sending payment information to make a purchase from
 | ref_id| int | ID of Reference |
 
 
-## API : GetConfirmPayment
+## 8. API : GetConfirmPayment
 ### Explanation
 To get a confirm payment by sending payment information to make a purchase from the bank.
 
