@@ -1,8 +1,390 @@
-1.  [API GetCountryList](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api-search)
-2.  [API PostDate](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api-product-detail)
-3.  [API GetPackageList](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--submit-order)
-4.  [API PostUserDetail](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)
-5.  [API GetInsurancePremium](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)
-6. [API GetUserDetail](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)
-7. [API PostConfirmPayment](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)
-8. [API GetConfirmPayment](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)
+## API: Search
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2)คำอธิบาย
+
+สำหรับไว้ใช้ค้นหาสินค้า
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#url-apiv1product)URL: /api/v1/product
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#method-get)METHOD: GET
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#response)Response
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body)Body
+
+// Success (status code: 200)
+{
+    "total" : 1,
+    "products" : [
+        {   "id" : 1,
+            "product_name" : "43 Piece Dinner Set",
+            "product_price" : 12.95,
+            "product_image" : "/43-piece-dinner-set.png"
+        }
+    ]
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+total
+
+int
+
+จำนวนสินค้า
+
+id
+
+int
+
+รหัสสินค้า
+
+product_name
+
+string
+
+ชื่อสินค้า
+
+product_price
+
+decimal
+
+ราคาสินค้า
+
+product_image
+
+string
+
+รูปภาพสินค้า
+
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api-product-detail)API: Product Detail
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-1)คำอธิบาย
+
+สำหรับแสดงข้อมูลของสินค้าชิ้นนั้น
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#url-apiv1productid)URL: /api/v1/product/:id
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#method-get-1)METHOD: GET
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#response-1)Response
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header-1)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body-1)Body
+
+// Success (status code: 200)
+{
+    "product_name" : "43 Piece Dinner Set",
+    "product_price" : 12.95,
+    "product_quantify" : 1,
+    "product_brand" : "CoolKidz",
+    "product_image" : "/43-piece-dinner-set.png"      
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+product_name
+
+string
+
+ชื่อสินค้า
+
+product_price
+
+decimal
+
+ราคาสินค้า
+
+product_quantity
+
+int
+
+จำนวนสินค้า
+
+product_brand
+
+string
+
+ยี่ห้อสินค้า
+
+product_image
+
+string
+
+รูปภาพสินค้า
+
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--submit-order)API : Submit Order
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-2)คำอธิบาย
+
+ยืนยันการสั่งซื้อสินค้า โดยจะส่งข้อมูลสินค้าและที่อยู่ในการจัดส่ง
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#url--apiv1order)URL : /api/v1/order
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#method-post)METHOD: POST
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#request)Request
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header-2)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body-2)Body
+
+// Success (status code: 200)
+{
+    "cart" : [
+        { 
+          "product_id": 1,
+          "quantity": 1
+        }
+       ],
+    "shipping_method" : "Kerry",
+    "shipping_address" : "405/37 ถ.มหิดล",
+    "shipping_sub_district" : "ต.ท่าศาลา",
+    "shipping_district" : "อ.เมือง",
+    "shipping_province" : "จ.เชียงใหม่",
+    "shipping_zip_code" : "50000",
+    "recipient_name" : "ณัฐญา ชุติบุตร",
+    "recipient_phone_number" : "0970809292"
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+cart
+
+object
+
+ตะกร้าสินค้า
+
+product_id
+
+int
+
+หมายเลขคำสั่งซื้อ
+
+quantity
+
+int
+
+จำนวนสินค้า
+
+shipping_method
+
+string
+
+วิธีการจัดส่ง
+
+shipping_address
+
+string
+
+ที่อยู่
+
+shipping_sub_district
+
+string
+
+ตำบล
+
+shipping_district
+
+string
+
+อำเภอ
+
+shipping_province
+
+string
+
+จังหวัด
+
+shipping_zip_code
+
+string
+
+รหัสไปรษณีย์
+
+recipient_name
+
+string
+
+ชื่อผู้รับ
+
+recipient_phone_number
+
+string
+
+เบอร์โทรศัพท์
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#response-2)Response
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header-3)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body-3)Body
+
+// Success (status code: 200)
+{
+    "order_id" : "8004359103",
+    "total_price" : 14.95
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+order_id
+
+int
+
+รหัสคำสั่งซื้อ
+
+total_price
+
+decimal
+
+ราคารวม
+
+## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#api--confirm-payment)API : Confirm Payment
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#%E0%B8%84%E0%B8%B3%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2-3)คำอธิบาย
+
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#url--apiv1confirmpayment)URL : /api/v1/confirmPayment
+
+### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#method-post-1)METHOD: POST
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#request-1)Request
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header-4)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body-4)Body
+
+// Success (status code: 200)
+{
+    "order_id" : "8004359105",
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 14.95
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+payment_type
+
+string
+
+วิธีการชำระเงิน
+
+type
+
+string
+
+ประเภทบัตร
+
+card_number
+
+string
+
+หมายเลขบัตร
+
+cvv
+
+string
+
+ยี่ห้อสินค้า
+
+expired_month
+
+int
+
+เดือนที่หมดอายุของบัตร
+
+expired_year
+
+int
+
+ปีที่หมดอายุของบัตร
+
+card_name
+
+string
+
+ชื่อผู้ถือบัตร
+
+total_price
+
+decimal
+
+ราคารวม
+
+#### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#response-3)Response
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#header-5)Header
+
+{
+    "Content-Type": "application/json"
+}
+
+##### [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/API-Specification#body-5)Body
+
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+
+**Name**
+
+**Type**
+
+**Description**
+
+notify_message
+
+string
+
+ข้อความแจ้งเตือน
