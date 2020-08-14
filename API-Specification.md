@@ -20,9 +20,9 @@ To get a list of countries.
 {
     "countries" : [
         {"country_code" :"CH",
-		"country_name":"Switzerland"}
+		"country_name":"Switzerland"},
 		{"country_code":"JP",
-		"country_name":"Japan"}
+		"country_name":"Japan"},
 		{"country_code":"PL",
 		"country_name":"Poland"}
     ]
@@ -115,7 +115,7 @@ To post user details into API
 	"firstname": "Tidanat",
 	"lastname": "Kumpuak",
 	"citizen_id": "1234567899999",
-	"birth_date": 12/08/1997,
+	"birth_date": "12/08/1997",
 	"citizen_number": 1,
 	"beneficially_name": "Yaya Kumpuak"
 }
@@ -149,7 +149,7 @@ To get a calculated insurance premium from ...
 ```json
 // Success (status code: 200)
 {
-	insurance_number : "GTL-02291-02455-001",
+	"insurance_number" : "GTL-02291-02455-001",
 	[
 		"package_id" : 1,
 		"package_details" : "xxxx",
@@ -190,7 +190,7 @@ To get user details...
 	"firstname": "Tidanat",
 	"lastname": "Kumpuak",
 	"citizen": "1234567899999",
-	"birth_date": 12/08/1997,
+	"birth_date": "12/08/1997",
 }
 ```
 
