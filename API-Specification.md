@@ -202,3 +202,242 @@
 |---------|----------|--------|
 | notify_message | string | ข้อความแจ้งเตือน |
 
+
+## API : GetInsurancePremium
+### คำอธิบาย
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
+
+### URL : /api/v1/confirmPayment				
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359105",
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 14.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| payment_type | string | วิธีการชำระเงิน|
+| type | string | ประเภทบัตร |
+| card_number | string | หมายเลขบัตร |
+| cvv | string | ยี่ห้อสินค้า |
+| expired_month | int | เดือนที่หมดอายุของบัตร |
+| expired_year | int | ปีที่หมดอายุของบัตร |
+| card_name | string | ชื่อผู้ถือบัตร |
+| total_price | decimal | ราคารวม |
+
+#### Response
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| notify_message | string | ข้อความแจ้งเตือน |
+
+
+## API : GetUserDetail
+### คำอธิบาย
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
+
+### URL : /api/v1/confirmPayment				
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359105",
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 14.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| payment_type | string | วิธีการชำระเงิน|
+| type | string | ประเภทบัตร |
+| card_number | string | หมายเลขบัตร |
+| cvv | string | ยี่ห้อสินค้า |
+| expired_month | int | เดือนที่หมดอายุของบัตร |
+| expired_year | int | ปีที่หมดอายุของบัตร |
+| card_name | string | ชื่อผู้ถือบัตร |
+| total_price | decimal | ราคารวม |
+
+#### Response
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| notify_message | string | ข้อความแจ้งเตือน |
+
+
+## API : PostConfirmPayment
+### คำอธิบาย
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
+
+### URL : /api/v1/confirmPayment				
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359105",
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 14.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| payment_type | string | วิธีการชำระเงิน|
+| type | string | ประเภทบัตร |
+| card_number | string | หมายเลขบัตร |
+| cvv | string | ยี่ห้อสินค้า |
+| expired_month | int | เดือนที่หมดอายุของบัตร |
+| expired_year | int | ปีที่หมดอายุของบัตร |
+| card_name | string | ชื่อผู้ถือบัตร |
+| total_price | decimal | ราคารวม |
+
+#### Response
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| notify_message | string | ข้อความแจ้งเตือน |
+
+
+## API : GetConfirmPayment
+### คำอธิบาย
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
+
+### URL : /api/v1/confirmPayment				
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359105",
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 14.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| payment_type | string | วิธีการชำระเงิน|
+| type | string | ประเภทบัตร |
+| card_number | string | หมายเลขบัตร |
+| cvv | string | ยี่ห้อสินค้า |
+| expired_month | int | เดือนที่หมดอายุของบัตร |
+| expired_year | int | ปีที่หมดอายุของบัตร |
+| card_name | string | ชื่อผู้ถือบัตร |
+| total_price | decimal | ราคารวม |
+
+#### Response
+##### Header
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| notify_message | string | ข้อความแจ้งเตือน |
