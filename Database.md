@@ -59,6 +59,6 @@
 | bank_name | string | Name of Bank Account| Kbank |
 | acc_number| string | Account Number| xxxx1111 |
 | amount | float| Total Price to Pay| 357.00 |
-| note | string | Note | Switzerland trip |
+| note | string | Note | a lovely Switzerland trip |
 | status| boolean | Status of Payment Transaction | Pass |
 | ref_id| string| Reference ID of Transaction | xxxxx |
