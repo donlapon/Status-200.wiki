@@ -19,7 +19,7 @@ To get a list of countries.
 // write a comment
 {
     "countries" : [
-        {"country_code" :"CH",
+                {"country_code" :"CH",
 		"country_name":"Switzerland"},
 		{"country_code":"JP",
 		"country_name":"Japan"},
