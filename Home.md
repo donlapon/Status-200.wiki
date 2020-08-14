@@ -9,7 +9,7 @@
 7. [API PostConfirmPayment](https://github.com/donlapon/Status-200/wiki/API-Specification#7-api--postconfirmpayment)
 8. [API GetConfirmPayment](https://github.com/donlapon/Status-200/wiki/API-Specification#8-api--getconfirmpayment)
 
-## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki#database-and-data-dictionary)Database and Data Dictionary
+## [](https://github.com/donlapon/Status-200/wiki#database-and-data-dictionary)Database and Data Dictionary
 
 -   Database name :  [allianzinsurance](https://github.com/donlapon/Status-200/wiki/Database#database-name--allianzinsurance)
 -   Table name :  [country](https://github.com/donlapon/Status-200/wiki/Database#table-name--country)
