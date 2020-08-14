@@ -11,9 +11,10 @@
 
 ## [](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki#database-and-data-dictionary)Database and Data Dictionary
 
--   Database name :  [toy](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/Database-and-Data-Dictionary#database-name--toy)
--   Table name :  [products](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/Database-and-Data-Dictionary#table-name--products)
--   Table name :  [order_product](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/Database-and-Data-Dictionary#table-name--order_product)
--   Table name :  [shipping](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/Database-and-Data-Dictionary#table-name--shipping)
--   Table name :  [orders](https://github.com/SCK-SEAL-TEAM-One/shopping-cart/wiki/Database-and-Data-Dictionary#table-name--orders)
+-   Database name :  [allianzinsurance](https://github.com/donlapon/Status-200/wiki/Database#database-name--allianzinsurance)
+-   Table name :  [country](https://github.com/donlapon/Status-200/wiki/Database#table-name--country)
+-   Table name :  [insurance_package](https://github.com/donlapon/Status-200/wiki/Database#table-name--insurance_package)
+-   Table name :  [insurance_premium](https://github.com/donlapon/Status-200/wiki/Database#table-name--insurance_premium)
+-   Table name :  [insurance_detail](https://github.com/donlapon/Status-200/wiki/Database#table-name--insurance_detail)
+-   Table name :  [transaction](https://github.com/donlapon/Status-200/wiki/Database#table-name--transaction)
 
