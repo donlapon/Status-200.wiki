@@ -7,7 +7,7 @@
 | ----------|:------------ |:---------------- |:-----------:|
 | country_code | int | Code of country | 2 |
 | country_name | string | Name of country | Switzerland |
-| URL| string | URL | http://localhost:4200/|
+| url| string | URL | http://localhost:4200/|
 
 
   
