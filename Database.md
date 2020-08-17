@@ -7,6 +7,7 @@
 | ----------|:------------ |:---------------- |:-----------:|
 | country_code | int | Code of country | 2 |
 | country_name | string | Name of country | Switzerland |
+| URL| string | URL | http://localhost:4200/|
 
 
   
@@ -15,10 +16,10 @@
 
 | **Name** | **Type** | **Description** | **Example** |
 | ----------|:------------ |:---------------- |:-----------:|
-| package_id | int | ID of package | 1 |
-| package_name | string | Name of package | Package A |
-| package_detail | string | Detail of package| xxxxxxxxx |
 | country_code | int | Code of country | 1 |
+| package_list | object| A List of Package | xxxxxxx |
+| package_name | string | Name of package | Package A |
+| package_detail | object| Detail of package| xxxxxxxxx |
 
   
  
@@ -28,7 +29,7 @@
 | **Name** | **Type** | **Description** | **Example** |
 | ----------|:------------ |:---------------- |:-----------:|
 | travelling_duration| int | Amount of Date | 6 |
-| price | float| Price to Pay| 357.00 |
+| price | decimal| Price to Pay| 357.00 |
 
 
 ### Table name : insurance_detail
