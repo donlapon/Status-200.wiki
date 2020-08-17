@@ -85,7 +85,7 @@ To get a list of packages.
 { [
 	{"id" :  1,
 	"package_name" :  "A"}
-	]
+  ]
 }
 ```
 | **Name** | **Type** | **Description** |
