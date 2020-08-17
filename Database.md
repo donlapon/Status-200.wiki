@@ -5,8 +5,8 @@
 
 | **Name** | **Type** | **Description** | **Example** |
 | ----------|:------------ |:---------------- |:-----------:|
-| country_code | int | Code of country | 2 |
-| country_name | string | Name of country | Switzerland |
+| country_code | int | Code of Country | 2 |
+| country_name | string | Name of Country | Switzerland |
 | url| string | URL | http://localhost:4200/|
 
 
@@ -16,10 +16,10 @@
 
 | **Name** | **Type** | **Description** | **Example** |
 | ----------|:------------ |:---------------- |:-----------:|
-| country_code | int | Code of country | 1 |
+| country_code | int | Code of Country | 1 |
 | package_list | object| A List of Package | xxxxxxx |
-| package_name | string | Name of package | Package A |
-| package_detail | object| Detail of package| xxxxxxxxx |
+| package_name | string | Name of Package | Package A |
+| package_detail | object| Detail of Package| xxxxxxxxx |
 
   
  
