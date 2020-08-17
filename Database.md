@@ -41,12 +41,13 @@
 | start_date| date | Departure Date| 21/08/2020 |
 | end_date | date | Return Date| 26/08/2020 |
 | duration | int | Number of Trip Day| 6 |
-| totalprice| float| Number of Total Price | 357.00 |
+| total_price| float| Number of Total Price | 357.00 |
 | transaction_id| int| ID of Transaction| XX |
-| customer_1stname | string| Customer First Name| Tidanat |
+| title| string | Title of Name| Ms.|
+| customer_firstname | string| Customer First Name| Tidanat |
 | customer_lastname | string| Customer Last Name| Kumpuak |
 | id_card| string| Citizen ID Card | 1234567899999 |
-| birthdate| date | Date of Birth| 12/08/1997 |
+| birth_date| date | Date of Birth| 12/08/1997 |
 | beneficially| string| Beneficially Name| Yaya Kumpuak |
 | telno| string | Telephone Number | 0955166862 |
 | email | string | E-mail| farz.fj@gmail.com|
