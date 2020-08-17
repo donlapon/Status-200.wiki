@@ -90,8 +90,8 @@ To get a list of packages.
 ```
 | **Name** | **Type** | **Description** |
 |---------|----------|--------|
-| id | int | ID of package |
-| package_name | String | Name of Package |
+| id | int | ID of Package |
+| package_name | string | Name of Package |
 
 ## 4. API : PostUserDetail
 ### Explanation
@@ -123,7 +123,7 @@ To post user details into API
 | **Name** | **Type** | **Description** |
 |---------|----------|--------|
 | title | string | Title of Name|
-| firstname| decimal | Firstname of Travaller |
+| firstname| string | Firstname of Travaller |
 | lastname | int | Lastname of Travaller |
 | citizen | string | Citizen ID |
 | birth_date| string | Date of Birth |
@@ -190,7 +190,7 @@ To get user details...
 	"firstname": "Tidanat",
 	"lastname": "Kumpuak",
 	"citizen": "1234567899999",
-	"birth_date": "12/08/1997",
+	"birth_date": "12/08/1997"
 }
 ```
 
@@ -225,7 +225,7 @@ To post a confirm payment by sending payment information to make a purchase from
 // Success (status code: 200)
 {
 	"transaction_id",
-	"ref_id" : 447939,
+	"ref_id" : 447939
 }
 ```
 
