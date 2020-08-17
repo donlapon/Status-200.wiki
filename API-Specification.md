@@ -253,7 +253,7 @@ To get a confirm payment by sending payment information to make a purchase from 
 ```json
 // Success (status code: 200)
 {
-	"transaction_id",
+	"transaction_id"
 }
 ```
 
