@@ -224,7 +224,7 @@ To post a confirm payment by sending payment information to make a purchase from
 ```json
 // Success (status code: 200)
 {
-	"transaction_id" : aaaaa,
+	"transaction_id" : 333333333333,
 	"ref_id" : 447939
 }
 ```
